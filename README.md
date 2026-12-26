@@ -41,6 +41,6 @@ Use the horizontal lockup by default, stacked in square or tall spaces, and the 
 
 Write **Deverance** in text. The wordmark is lowercase.
 
-## Usage
+## License
 
-The Deverance name and logo identify Deverance. You may use them to refer to the project, not to suggest endorsement or to brand your own product. All rights reserved, except the font, which keeps its own license.
+See [LICENSE](LICENSE). All rights reserved, except the font, which keeps its own license.
