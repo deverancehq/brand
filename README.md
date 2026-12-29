@@ -31,7 +31,7 @@ Use the horizontal lockup by default, stacked in square or tall spaces, and the 
 
 | Black | White |
 |---|---|
-| `#0C0D0C` | `#F7F7F4` |
+| `#000000` | `#FFFFFF` |
 
 ## Type
 
