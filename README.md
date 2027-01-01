@@ -16,7 +16,7 @@
 | [`favicon`](favicon) | SVG, ICO and PNG. |
 | [`social`](social) | Avatars, banners and preview images. |
 | [`colors`](colors) | CSS, JSON and swatch. |
-| [`fonts`](fonts) | Space Grotesk. |
+| [`fonts`](fonts) | Inscribe 0.1.0. |
 
 ## Logo
 
@@ -35,7 +35,7 @@ Use the horizontal lockup by default, stacked in square or tall spaces, and the 
 
 ## Type
 
-[Space Grotesk](fonts/space-grotesk) Bold. Licensed under the [SIL Open Font License](fonts/space-grotesk/OFL.txt).
+[Inscribe](https://github.com/deverancehq/inscribe) 0.1.0: [Display](fonts/inscribe/display) Bold for headlines and the wordmark, [Sans](fonts/inscribe/sans) for text, [Mono](fonts/inscribe/mono) for code. Licensed under the [SIL Open Font License](fonts/inscribe/OFL.txt).
 
 ## Name
 
